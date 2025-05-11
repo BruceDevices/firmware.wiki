@@ -69,6 +69,24 @@ API Reference for Native Functions Accessible from JS:
 
 ---
 
+### `analogWrite(pin: number, value: int)`
+
+[same as arduino's function](https://docs.arduino.cc/language-reference/en/functions/analog-io/analogWrite/)
+
+---
+
+### `digitalRead(pin: number)`
+
+[same as arduino's function](https://docs.arduino.cc/language-reference/en/functions/digital-io/digitalread/)
+
+---
+
+### `analogRead(pin: number)`
+
+[same as arduino's function](https://docs.arduino.cc/language-reference/en/functions/analog-io/analogRead/)
+
+---
+
 ### `pinMode(pin: number, mode: number)`
 
 **Description**: Configures the specified pin to behave as an input or an output.
