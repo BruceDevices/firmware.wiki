@@ -55,31 +55,6 @@ Also its possible to render images on the Bruce itself via the LittleFS or SD Ca
 # Themes
 Now its possible to have other themes for the menu functionalities!
 
-To use it, create a JSON file named `Theme.json` with the following structure:
-```json
-{
-  "priColor": "ffff",
-  "secColor": "ffff",
-  "bgColor": "0000",
-  "border": 0,
-  "label": 1,
-  "wifi": "wifi.png",
-  "ble": "ble.png",
-  "rf": "rf.png",
-  "rfid": "rfid.png",
-  "ir": "ir.png",
-  "fm": "fm.png",
-  "files": "files.png",
-  "gps": "gps.png",
-  "nrf": "nrf.png",
-  "interpreter": "interpreter.png",
-  "others": "others.png",
-  "clock": "clock.png",
-  "connect": "connect.png",
-  "config": "config.png"
-}
-```
-
-And you will also need all of those pngs on the root of the filesystem (SD or LittleFS) for you device with a compatible resolution for it to work.
+See the [guide here on how to create them](https://github.com/pr3y/Bruce/tree/main/sd_files/themes).
 
 To look for community themes, for now you can look at this thread in Bruce discord: https://discord.com/channels/1264994142769909854/1351879900037906462
