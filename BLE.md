@@ -41,3 +41,7 @@ Bluetooth notification spamming for Samsung devices *(added in version 1.0.0)*.
 
 ## Spam All
 A universal option to spam all supported devices simultaneously, it is more effective in controlled environments)
+
+# iBeacon
+
+Simulate an Apple iBeacon/Airtag. Can be tracked with an app like [Beacon Locator](https://f-droid.org/en/packages/com.samebits.beacon.locator/), which also provides an estimation of the distance.
