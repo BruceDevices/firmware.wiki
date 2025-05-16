@@ -24,6 +24,7 @@ API Reference for Native Functions Accessible from JS:
  - [Subghz](https://github.com/pr3y/Bruce/wiki/Interpreter#subghzrf-functions)
  - [Badusb](https://github.com/pr3y/Bruce/wiki/Interpreter#badusb-functions)
 
+[New alternative Flipper-like API](https://github.com/Tawank/bruce-js-tooling/)
 
 ## General
 
