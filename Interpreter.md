@@ -502,6 +502,8 @@ API Reference for Native Functions Accessible from JS:
 
 ### `irTransmitFile(filename : string)`
 
+### `irTransmit(data: string, protocol : string = "NEC", bits: int = 32)`
+
 ### `irRead(timeout_in_seconds : number) : string`
 
 ### `irReadRaw(timeout_in_seconds : number) : string`
@@ -511,6 +513,8 @@ API Reference for Native Functions Accessible from JS:
 ## SubGhz/RF functions
 
 ### `subghzTransmitFile(filename : string)`
+
+### `subghzTransmit(subghzTransmit(data : string, frequency : int = 433920000, te : int = 174, count : int = 10))`
 
 ### `subghzRead(timeout_in_seconds : number) : string`
 
