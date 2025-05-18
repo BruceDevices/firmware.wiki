@@ -50,3 +50,6 @@ USB Mouse clicker that you can control the delay between the clicks, this is usu
 
 ## Interpreter
 Head over to the [Interpreter Section](https://github.com/pr3y/Bruce/wiki/Interpreter).
+
+## QRCodes
+You can display QR codes for the Bruce AP, or any given string.
