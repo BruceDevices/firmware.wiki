@@ -44,4 +44,4 @@ A universal option to spam all supported devices simultaneously, it is more effe
 
 # iBeacon
 
-Simulate an Apple iBeacon/Airtag. Can be tracked with an app like [Beacon Locator](https://f-droid.org/en/packages/com.samebits.beacon.locator/), which also provides an estimation of the distance.
+Simulate an Apple [iBeacon/Airtag](https://en.m.wikipedia.org/wiki/IBeacon). It can be tracked with an app like [Beacon Locator](https://f-droid.org/en/packages/com.samebits.beacon.locator/), which also provides an estimation of the distance.
