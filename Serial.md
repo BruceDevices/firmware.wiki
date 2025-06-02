@@ -2,7 +2,7 @@ Bruce also accept command inputs via serial port after https://github.com/pr3y/B
 
 List of supported commands:
 ```
-ir, subghz, music_player, say, led, power, clock, tone, gpio, i2c, storage, settings, factory_reset
+ir, subghz, music_player, say, led, power, clock, screen, color, tone, gpio, i2c, storage, settings, factory_reset, badusb, js, crypto, uptime, date, free, info
 ```
 
 Most of these commands are compatible with the [Flipper Zero CLI](https://docs.flipper.net/development/cli#0Z9fs).
@@ -19,7 +19,7 @@ Most of these commands are compatible with the [Flipper Zero CLI](https://docs.f
 
 # Reference
 
-(still incomplete)
+(incomplete)
 
 | Full command | Arguments | Description | Alias |
 | ------------ | --------- | ----------- | ----------- |
