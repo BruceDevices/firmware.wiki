@@ -8,6 +8,7 @@ Some [example scripts are here](https://github.com/pr3y/Bruce/tree/main/sd_files
 You can copy your favourite scripts in the `/scripts` folder and have them listed in the ["Scripts" menu](https://github.com/pr3y/Bruce/issues/258).
 
 For easier development, you can use [this bash script to upload code directly via serial](https://github.com/eadmaster/Bruce/blob/53090dabfdfb1ed19314b99abb441961c29469b2/bin/bruceserialrun). (linux only)
+Or this [TypeScript developement SDK](InterpreterTypescript) works in linux and windows.
 
 ### Important: JavaScript Compatibility
 
