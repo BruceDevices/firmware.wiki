@@ -2,7 +2,7 @@ Bruce also accept command inputs via serial port after https://github.com/pr3y/B
 
 List of supported commands:
 ```
-ir, subghz, music_player, say, led, power, clock, screen, color, tone, gpio, i2c, storage, settings, factory_reset, badusb, js, crypto, uptime, date, free, info
+ir, subghz, music_player, say, led, power, clock, screen, color, tone, gpio, i2c, storage, settings, factory_reset, badusb, js, crypto, uptime, date, free, info, webui
 ```
 
 Most of these commands are compatible with the [Flipper Zero CLI](https://docs.flipper.net/development/cli#0Z9fs).
@@ -16,6 +16,12 @@ Most of these commands are compatible with the [Flipper Zero CLI](https://docs.f
 - from a smartphone using [SerialManager](https://github.com/delletenebre/SerialManager2)
 - via the [WebUI](https://github.com/pr3y/Bruce/wiki/Others#webui) ["SerialCmd" button](https://github.com/pr3y/Bruce/pull/134)
 - after starting the WebUI, with `curl -XPOST "http://bruce.local/cm" -d "cmnd=say My name is Bruce"`
+
+Serial connection settings:
+
+ - Speed: 115200
+ - 8 data bits, 1 stop bit, no parity, no Flow Control
+
 
 # Reference
 
