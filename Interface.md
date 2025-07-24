@@ -26,12 +26,18 @@ example:
     "1": "rf tx_from_file BruceRF/plug1_on.sub",
     "2": "rf tx_from_file BruceRF/plug2_on.sub",
     "t": "ir tx_from_file BruceIR/tv_telefunken_power.ir",
-    "l": "ir tx_from_file BruceIR/desklamp_on.ir",
+    "l": "ir tx_from_file BruceIR/desklamp_off.ir",
+    "L": "ir tx_from_file BruceIR/desklamp_on.ir"
 } 
 
 ````
 
+The action string on the right can be [any supported serial command](https://github.com/pr3y/Bruce/wiki/Serial).
+
+ > [!TIP]
+> Uppercase/lowercase letters are considered different and so can have different actions associated. Symbols are also supported as trigger keys.
 
 
+While inside any app these triggers are no longer active.
 
-In the file picker you can also cycle filenames by pressing the initial letter in the keyboard, and jump pages with left and right.
+In the file picker you can cycle filenames by pressing the initial letter in the keyboard, and jump pages with left and right.
