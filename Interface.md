@@ -38,6 +38,6 @@ The action string on the right can be [any supported serial command](https://git
 > Uppercase/lowercase letters are considered different and so can have different actions associated. Symbols are also supported as trigger keys.
 
 
-While inside any app these triggers are no longer active.
+While inside any app these shortcuts are no longer active.
 
 In the file picker you can cycle filenames by pressing the initial letter in the keyboard, and jump pages with left and right.
