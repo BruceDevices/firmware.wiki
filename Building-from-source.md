@@ -35,16 +35,8 @@ pio run -e m5stack-cardputer -t build-firmware
 pio run -e m5stack-cplus2 -t build-firmware
 pio run -e m5stack-cplus1_1 -t build-firmware
 ```
-                print("Host compiler not found; skipping mqjs_stdlib header generation.")
-                print("Set MQJS_HOST_CC or mqjs_host_cc to a GCC-compatible compiler, or use Docker.")
-                print("\nOn Windows:\n-")
-                print("- open C:\\msys64\\ucrt64.exe")
-                print("- run on UCRT64 terminal: pacman -S --needed mingw-w64-i686-toolchain")
-                print("- add C:\\msys64\\mingw32\\bin to PATH, cmd: setx PATH \"%PATH%;C:\\msys64\\mingw32\\bin\\\"")
-                print("- close and open VSCode again")
-                
-                print("\nOn Linux:\n- run on terminal: sudo apt-get install -y --no-install-recommends gcc-multilib libc6-dev-i386\n\n")
-# Windows build
+
+## Windows build
 * Install [Git](https://git-scm.com/download/win)
 * Install Python using the Microsoft Store
 * Install VSCode
