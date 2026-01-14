@@ -7,7 +7,7 @@ With this you will have 5 .bin files on the project folder, with they being the 
 Requirements
 ```sh
 sudo apt update
-sudo apt install python3-pip git
+sudo apt install -y --no-install-recommends python3-pip git gcc-multilib libc6-dev-i386
 pip3 install platformio
 export PATH=$PATH:~/.local/bin
 source ~/.bashrc
@@ -35,11 +35,23 @@ pio run -e m5stack-cardputer -t build-firmware
 pio run -e m5stack-cplus2 -t build-firmware
 pio run -e m5stack-cplus1_1 -t build-firmware
 ```
-
+                print("Host compiler not found; skipping mqjs_stdlib header generation.")
+                print("Set MQJS_HOST_CC or mqjs_host_cc to a GCC-compatible compiler, or use Docker.")
+                print("\nOn Windows:\n-")
+                print("- open C:\\msys64\\ucrt64.exe")
+                print("- run on UCRT64 terminal: pacman -S --needed mingw-w64-i686-toolchain")
+                print("- add C:\\msys64\\mingw32\\bin to PATH, cmd: setx PATH \"%PATH%;C:\\msys64\\mingw32\\bin\\\"")
+                print("- close and open VSCode again")
+                
+                print("\nOn Linux:\n- run on terminal: sudo apt-get install -y --no-install-recommends gcc-multilib libc6-dev-i386\n\n")
 # Windows build
 * Install [Git](https://git-scm.com/download/win)
 * Install Python using the Microsoft Store
 * Install VSCode
+* Install MSYS2 https://www.msys2.org/ at default path
+* Open C:\msys64\ucrt64.exe
+* Run on UCRT64 terminal: `pacman -S --needed mingw-w64-i686-toolchain`
+* Add C:\msys64\mingw32\bin to PATH, cmd: `setx PATH "%PATH%;C:\msys64\mingw32\bin"`
 * Download the repository and extract it somewhere you want
 * Within VSCode, `File>Open Folder...` and select the folder of the firmware
 * If it doesn't prompt to install Platformio, click on "Extentions" (4 swares icon on the left) and install Platformio (and restart VsCode)
@@ -48,6 +60,9 @@ pio run -e m5stack-cplus1_1 -t build-firmware
 * Now click in the :heavy_check_mark: Icon in the Status Bar (beside the cute little House), it will start building your project
 * if you want to upload directly, you can do it clicking in the "->" arrow to upload to your device
 * If you want to output a binary you can flash, use the "build-firmware" Custom task in the PlatformIO Extension Sidebar Menu named "project tasks"
+
+## On MAC
+* run on terminal: `xcode-select --install`
 
 
 # Github
